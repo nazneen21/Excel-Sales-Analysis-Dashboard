@@ -31,5 +31,8 @@ Furniture was the highest-revenue product category in this dataset.
 ## Dataset
 The dataset contains 1,200 fictional sales records covering January to December 2025.
 
+## Dashboard Preview
+![Excel Sales Dashboard](dashboard.png)
+
 ## Project Objective
 To demonstrate practical Excel skills in data cleaning, data analysis, PivotTables, PivotCharts, and dashboard creation.
